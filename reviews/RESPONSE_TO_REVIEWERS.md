@@ -86,9 +86,15 @@ Abstract and §6 of PAPER_FINAL.md were updated accordingly.*
    processes the full ~350K-token document (3/3 markers). Full record:
    `analysis/probes/PROBE_RERUN_20261208.md`. §6 now states the re-run date
    and that it should be repeated close to submission.
-4. **Data-release location.** Still undecided ("to be decided before
-   submission", Data Availability note). v2 makes no reproducibility claim
-   from a released log.
+4. **Data-release location.** DONE 2026-12-08. Released openly on GitHub:
+   https://github.com/xhr135/the-middle-was-never-there (public; code MIT,
+   data and paper text CC BY 4.0) — 42 files: the paper, the 8,340-row run
+   log, the manifest, the harness/scorer/analysis code, the probe write-ups,
+   the figures, and the reviews with this response. A copy is also kept
+   locally in `release/` under the paper directory. Full document texts are
+   not redistributed (mixed licences); the manifest gives every document's
+   source, needle, question, and gold answer. The Data Availability section
+   in the paper now states the location.
 5. **Word-count target (R3-C7/C10/C13).** v2 is ~6,100 words, abstract 221
    words — above the 4,000–4,500 / ~180 targets. See "Revision at a glance".
 6. **Dots 100% dip mechanism (R3-C4).** The dip is statistically established
