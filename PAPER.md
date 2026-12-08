@@ -427,6 +427,20 @@ Check the channel before you blame the model.
 
 ---
 
+## Data Availability
+
+The full run log (8,340 rows), the experiment manifest, the harness and
+scorer, the analysis scripts, the probe write-ups, the figures, and the
+reviewer response are openly available at
+https://github.com/xhr135/the-middle-was-never-there (code MIT, data and
+paper text CC BY 4.0). The full document texts are not redistributed: the
+corpus mixes public-domain and licensed sources. The manifest gives the
+source of every document, the needle text, the questions, and the gold
+answers, so the corpus can be rebuilt; the run log is complete without the
+texts.
+
+---
+
 ## References
 
 1. Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni,
