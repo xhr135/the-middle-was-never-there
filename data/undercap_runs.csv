@@ -1,0 +1,196 @@
+run_id,doc,task,depth,model,prompt_tokens,answer,gold,em,f1,status
+D001_T1_d0_xing_uc,D001,T1,0%,xing,81032,"£4,700","£4,700",1,1.0,completed
+D001_T1_d25_xing_uc,D001,T1,25%,xing,81033,"£4,700","£4,700",1,1.0,completed
+D001_T1_d100_xing_uc,D001,T1,100%,xing,81033,"£4,700","£4,700",1,1.0,completed
+D001_T2_d0_xing_uc,D001,T2,0%,xing,81033,"£4,700","£4,700",1,1.0,completed
+D001_T2_d25_xing_uc,D001,T2,25%,xing,81034,"£4,700","£4,700",1,1.0,completed
+D001_T1_d50_xing_uc,D001,T1,50%,xing,81033,"£4,700","£4,700",1,1.0,completed
+D001_T1_d75_xing_uc,D001,T1,75%,xing,81033,"The Harrowgate estate was sold in 1811 for £4,700.","£4,700",1,0.333,completed
+D001_T2_d50_xing_uc,D001,T2,50%,xing,81034,"£4,700","£4,700",1,1.0,completed
+D001_T2_d75_xing_uc,D001,T2,75%,xing,81034,"£4,700","£4,700",1,1.0,completed
+D001_T2_d100_xing_uc,D001,T2,100%,xing,81034,"£4,700","£4,700",1,1.0,completed
+D026_T1_d0_xing_uc,D026,T1,0%,xing,44524,顾清,顾清,1,1.0,completed
+D001_T3_d0_xing_uc,D001,T3,0%,xing,81044,"£4,700","£4,700",1,1.0,completed
+D026_T1_d25_xing_uc,D026,T1,25%,xing,44524,顾清,顾清,1,1.0,completed
+D001_T3_d75_xing_uc,D001,T3,75%,xing,81045,"£4,700","£4,700",1,1.0,completed
+D026_T1_d50_xing_uc,D026,T1,50%,xing,44524,顾清,顾清,1,1.0,completed
+D001_T3_d100_xing_uc,D001,T3,100%,xing,81045,"£4,700","£4,700",1,1.0,completed
+D001_T3_d50_xing_uc,D001,T3,50%,xing,81045,"£4,700","£4,700",1,1.0,completed
+D026_T1_d75_xing_uc,D026,T1,75%,xing,44524,顾清,顾清,1,1.0,completed
+D026_T1_d100_xing_uc,D026,T1,100%,xing,44524,顾清,顾清,1,1.0,completed
+D026_T2_d0_xing_uc,D026,T2,0%,xing,44522,顾清,顾清,1,1.0,completed
+D026_T2_d50_xing_uc,D026,T2,50%,xing,44522,顾清,顾清,1,1.0,completed
+D026_T2_d25_xing_uc,D026,T2,25%,xing,44522,顾清,顾清,1,1.0,completed
+D026_T2_d100_xing_uc,D026,T2,100%,xing,44522,顾清,顾清,1,1.0,completed
+D026_T2_d75_xing_uc,D026,T2,75%,xing,44522,顾清,顾清,1,1.0,completed
+D026_T3_d0_xing_uc,D026,T3,0%,xing,44526,文档中没有,三月初九,0,0.0,completed
+D026_T3_d25_xing_uc,D026,T3,25%,xing,44526,三月初九,三月初九,1,1.0,completed
+D026_T3_d75_xing_uc,D026,T3,75%,xing,44526,三月初九,三月初九,1,1.0,completed
+D026_T3_d50_xing_uc,D026,T3,50%,xing,44526,三月初九,三月初九,1,1.0,completed
+D026_T3_d100_xing_uc,D026,T3,100%,xing,44526,三月初九。,三月初九,1,0.889,completed
+D001_T3_d25_xing_uc,D001,T3,25%,xing,81045,"£4,700","£4,700",1,1.0,completed
+D002_T1_d0_xing_uc,D002,T1,0%,xing,,,"£4,837",,,failed
+D002_T2_d0_xing_uc,D002,T2,0%,xing,,,"£4,837",,,failed
+D002_T1_d75_xing_uc,D002,T1,75%,xing,,,"£4,837",,,failed
+D002_T1_d100_xing_uc,D002,T1,100%,xing,,,"£4,837",,,failed
+D002_T1_d50_xing_uc,D002,T1,50%,xing,,,"£4,837",,,failed
+D002_T2_d50_xing_uc,D002,T2,50%,xing,,,"£4,837",,,failed
+D002_T2_d25_xing_uc,D002,T2,25%,xing,,,"£4,837",,,failed
+D002_T2_d100_xing_uc,D002,T2,100%,xing,,,"£4,837",,,failed
+D002_T2_d75_xing_uc,D002,T2,75%,xing,,,"£4,837",,,failed
+D002_T3_d0_xing_uc,D002,T3,0%,xing,,,"£4,837",,,failed
+D051_T1_d0_xing_uc,D051,T1,0%,xing,81714,A cedar box.,cedar box,1,0.8,completed
+D051_T1_d25_xing_uc,D051,T1,25%,xing,81714,A cedar box.,cedar box,1,0.8,completed
+D051_T1_d50_xing_uc,D051,T1,50%,xing,81714,A cedar box.,cedar box,1,0.8,completed
+D051_T1_d75_xing_uc,D051,T1,75%,xing,81714,In a cedar box.,cedar box,1,0.667,completed
+D051_T1_d100_xing_uc,D051,T1,100%,xing,81714,A cedar box.,cedar box,1,0.8,completed
+D002_T3_d100_xing_uc,D002,T3,100%,xing,,,"£4,837",,,failed
+D002_T3_d25_xing_uc,D002,T3,25%,xing,,,"£4,837",,,failed
+D002_T3_d75_xing_uc,D002,T3,75%,xing,,,"£4,837",,,failed
+D002_T3_d50_xing_uc,D002,T3,50%,xing,,,"£4,837",,,failed
+D002_T1_d25_xing_uc,D002,T1,25%,xing,,,"£4,837",,,failed
+D051_T2_d75_xing_uc,D051,T2,75%,xing,81714,Cedar,cedar box,1,0.667,completed
+D051_T2_d25_xing_uc,D051,T2,25%,xing,81714,Cedar,cedar box,1,0.667,completed
+D051_T2_d0_xing_uc,D051,T2,0%,xing,81714,Cedar,cedar box,1,0.667,completed
+D051_T2_d50_xing_uc,D051,T2,50%,xing,81714,Cedar,cedar box,1,0.667,completed
+D051_T3_d0_xing_uc,D051,T3,0%,xing,81733,A cedar box.,cedar box,1,0.8,completed
+D051_T2_d100_xing_uc,D051,T2,100%,xing,81714,Cedar,cedar box,1,0.667,completed
+D051_T3_d25_xing_uc,D051,T3,25%,xing,81733,A cedar box.,cedar box,1,0.8,completed
+D076_T1_d0_xing_uc,D076,T1,0%,xing,40684,九个月,九个月,1,1.0,completed
+D076_T1_d50_xing_uc,D076,T1,50%,xing,40687,文档中没有,九个月,0,0.0,completed
+D051_T3_d100_xing_uc,D051,T3,100%,xing,81733,A cedar box.,cedar box,1,0.8,completed
+D076_T1_d75_xing_uc,D076,T1,75%,xing,40686,文档中没有,九个月,0,0.0,completed
+D051_T3_d75_xing_uc,D051,T3,75%,xing,81733,"The Seal of the Confederation is kept in a box described in Article VII, Section 4.",cedar box,0,0.111,completed
+D076_T1_d25_xing_uc,D076,T1,25%,xing,40685,九个月,九个月,1,1.0,completed
+D051_T3_d50_xing_uc,D051,T3,50%,xing,81733,A cedar box.,cedar box,1,0.8,completed
+D076_T2_d0_xing_uc,D076,T2,0%,xing,40684,文档中没有,九个月,0,0.0,completed
+D076_T1_d100_xing_uc,D076,T1,100%,xing,40685,文档中没有,九个月,0,0.0,completed
+D076_T2_d75_xing_uc,D076,T2,75%,xing,40686,文档中没有,九个月,0,0.0,completed
+D076_T2_d100_xing_uc,D076,T2,100%,xing,40685,文档中没有,九个月,0,0.0,completed
+D076_T2_d50_xing_uc,D076,T2,50%,xing,40687,文档中没有,九个月,0,0.0,completed
+D076_T2_d25_xing_uc,D076,T2,25%,xing,40685,文档中没有,九个月,0,0.0,completed
+D076_T3_d0_xing_uc,D076,T3,0%,xing,40691,九个月,九个月,1,1.0,completed
+D076_T3_d100_xing_uc,D076,T3,100%,xing,40692,九个月,九个月,1,1.0,completed
+D076_T3_d50_xing_uc,D076,T3,50%,xing,40692,文档中没有,九个月,0,0.0,completed
+D076_T3_d25_xing_uc,D076,T3,25%,xing,40692,文档中没有,九个月,0,0.0,completed
+D076_T3_d75_xing_uc,D076,T3,75%,xing,40692,文档中没有,九个月,0,0.0,completed
+D052_T1_d25_xing_uc,D052,T1,25%,xing,81782,14 days,14 days,1,1.0,completed
+D052_T1_d50_xing_uc,D052,T1,50%,xing,81783,Not in document,14 days,0,0.0,completed
+D052_T1_d0_xing_uc,D052,T1,0%,xing,81780,14 days,14 days,1,1.0,completed
+D052_T1_d75_xing_uc,D052,T1,75%,xing,81783,14 days,14 days,1,1.0,completed
+D052_T2_d25_xing_uc,D052,T2,25%,xing,81792,"Under Section 219C, formal communications must go by recorded delivery and arrive no later than 14 days after sending.",14 days,1,0.19,completed
+D052_T2_d75_xing_uc,D052,T2,75%,xing,81793,Not in document,14 days,0,0.0,completed
+D052_T1_d100_xing_uc,D052,T1,100%,xing,81780,14 days,14 days,1,1.0,completed
+D052_T2_d0_xing_uc,D052,T2,0%,xing,81790,"Under Section 219C, formal communications must arrive no later than **14 days** after sending.",14 days,1,0.25,completed
+D052_T2_d50_xing_uc,D052,T2,50%,xing,81793,Not in document,14 days,0,0.0,completed
+D052_T2_d100_xing_uc,D052,T2,100%,xing,81790,14 days,14 days,1,1.0,completed
+D052_T3_d50_xing_uc,D052,T3,50%,xing,81796,Section 219C requires service within **14 days**.,14 days,1,0.444,completed
+D052_T3_d25_xing_uc,D052,T3,25%,xing,81796,Section 219C requires service within **14 days**.,14 days,1,0.444,completed
+D052_T3_d0_xing_uc,D052,T3,0%,xing,81796,14 days,14 days,1,1.0,completed
+D101_T1_d0_xing_uc,D101,T1,0%,xing,81151,"41,200","41,200",1,1.0,completed
+D052_T3_d75_xing_uc,D052,T3,75%,xing,81796,Section 219C requires service within **14 days**.,14 days,1,0.444,completed
+D101_T1_d50_xing_uc,D101,T1,50%,xing,81152,"41,200","41,200",1,1.0,completed
+D101_T1_d25_xing_uc,D101,T1,25%,xing,81152,"41,200","41,200",1,1.0,completed
+D101_T1_d75_xing_uc,D101,T1,75%,xing,81152,"41,200","41,200",1,1.0,completed
+D052_T3_d100_xing_uc,D052,T3,100%,xing,81796,14 days,14 days,1,1.0,completed
+D101_T1_d100_xing_uc,D101,T1,100%,xing,81152,"41,200","41,200",1,1.0,completed
+D101_T2_d75_xing_uc,D101,T2,75%,xing,81149,"41,200","41,200",1,1.0,completed
+D101_T2_d0_xing_uc,D101,T2,0%,xing,81148,"41,200","41,200",1,1.0,completed
+D101_T2_d50_xing_uc,D101,T2,50%,xing,81149,"41,200","41,200",1,1.0,completed
+D101_T3_d0_xing_uc,D101,T3,0%,xing,81166,"41,200","41,200",1,1.0,completed
+D101_T2_d25_xing_uc,D101,T2,25%,xing,81149,Not in document,"41,200",0,0.0,completed
+D101_T2_d100_xing_uc,D101,T2,100%,xing,81149,"41,200","41,200",1,1.0,completed
+D101_T3_d25_xing_uc,D101,T3,25%,xing,81167,"41,200","41,200",1,1.0,completed
+D101_T3_d100_xing_uc,D101,T3,100%,xing,81167,"41,200","41,200",1,1.0,completed
+D126_T1_d25_xing_uc,D126,T1,25%,xing,59310,文档中没有,312名,0,0.0,completed
+D126_T1_d0_xing_uc,D126,T1,0%,xing,59310,312名被试。,312名,1,0.727,completed
+D126_T1_d75_xing_uc,D126,T1,75%,xing,59310,312名被试，其中147名为左利手。,312名,1,0.381,completed
+D126_T1_d50_xing_uc,D126,T1,50%,xing,59310,文档中没有,312名,0,0.0,completed
+D101_T3_d50_xing_uc,D101,T3,50%,xing,81167,"41,200","41,200",1,1.0,completed
+D101_T3_d75_xing_uc,D101,T3,75%,xing,81167,"41,200","41,200",1,1.0,completed
+D126_T1_d100_xing_uc,D126,T1,100%,xing,59310,312名被试。,312名,1,0.727,completed
+D126_T2_d25_xing_uc,D126,T2,25%,xing,59308,文档中没有,312名,0,0.0,completed
+D126_T3_d0_xing_uc,D126,T3,0%,xing,59327,91分,91分,1,1.0,completed
+D126_T2_d75_xing_uc,D126,T2,75%,xing,59308,文档中没有,312名,0,0.0,completed
+D126_T2_d100_xing_uc,D126,T2,100%,xing,59308,312人,312名,1,0.75,completed
+D126_T2_d50_xing_uc,D126,T2,50%,xing,59308,文档中没有,312名,0,0.0,completed
+D126_T2_d0_xing_uc,D126,T2,0%,xing,59308,312人,312名,1,0.75,completed
+D126_T3_d25_xing_uc,D126,T3,25%,xing,59327,91分,91分,1,1.0,completed
+D126_T3_d50_xing_uc,D126,T3,50%,xing,59327,91分,91分,1,1.0,completed
+D126_T3_d75_xing_uc,D126,T3,75%,xing,59327,91分,91分,1,1.0,completed
+D126_T3_d100_xing_uc,D126,T3,100%,xing,59327,91分,91分,1,1.0,completed
+D103_T1_d50_xing_uc,D103,T1,50%,xing,88773,"41,611","41,611",1,1.0,completed
+D103_T1_d25_xing_uc,D103,T1,25%,xing,88773,"41,611","41,611",1,1.0,completed
+D103_T1_d75_xing_uc,D103,T1,75%,xing,88773,"41,611","41,611",1,1.0,completed
+D103_T1_d0_xing_uc,D103,T1,0%,xing,88773,"41,611","41,611",1,1.0,completed
+D103_T2_d0_xing_uc,D103,T2,0%,xing,88769,"41,611 machine-made reference examples.","41,611",1,0.5,completed
+D103_T2_d25_xing_uc,D103,T2,25%,xing,88769,"The RefNet system learned from **41,611 machine-made reference examples**.","41,611",1,0.308,completed
+D103_T3_d25_xing_uc,D103,T3,25%,xing,88787,RefNet-10B was evaluated on 363 test cases.,363,1,0.222,completed
+D103_T3_d0_xing_uc,D103,T3,0%,xing,88787,363,363,1,1.0,completed
+D103_T3_d50_xing_uc,D103,T3,50%,xing,88787,363,363,1,1.0,completed
+D103_T3_d100_xing_uc,D103,T3,100%,xing,88787,363,363,1,1.0,completed
+D103_T3_d75_xing_uc,D103,T3,75%,xing,88787,363,363,1,1.0,completed
+D151_T1_d25_xing_uc,D151,T1,25%,xing,84663,4700 seconds,4700,1,0.667,completed
+D103_T1_d100_xing_uc,D103,T1,100%,xing,88773,"41,611","41,611",1,1.0,completed
+D103_T2_d100_xing_uc,D103,T2,100%,xing,88769,"41,611 machine-made reference examples","41,611",1,0.5,completed
+D103_T2_d75_xing_uc,D103,T2,75%,xing,88769,"The RefNet system learned from **41,611 machine-made reference examples**.","41,611",1,0.308,completed
+D103_T2_d50_xing_uc,D103,T2,50%,xing,88769,"The RefNet system learned from **41,611** machine-made reference examples.","41,611",1,0.308,completed
+D151_T1_d50_xing_uc,D151,T1,50%,xing,84663,4700,4700,1,1.0,completed
+D151_T2_d0_xing_uc,D151,T2,0%,xing,84660,4700,4700,1,1.0,completed
+D151_T1_d100_xing_uc,D151,T1,100%,xing,84663,4700,4700,1,1.0,completed
+D151_T1_d0_xing_uc,D151,T1,0%,xing,84662,4700,4700,1,1.0,completed
+D151_T2_d25_xing_uc,D151,T2,25%,xing,84660,4700,4700,1,1.0,completed
+D151_T1_d75_xing_uc,D151,T1,75%,xing,84663,4700,4700,1,1.0,completed
+D151_T2_d50_xing_uc,D151,T2,50%,xing,84660,4700,4700,1,1.0,completed
+D151_T2_d100_xing_uc,D151,T2,100%,xing,84660,4700,4700,1,1.0,completed
+D151_T2_d75_xing_uc,D151,T2,75%,xing,84660,4700,4700,1,1.0,completed
+D151_T3_d0_xing_uc,D151,T3,0%,xing,84681,4700,4700,1,1.0,completed
+D151_T3_d75_xing_uc,D151,T3,75%,xing,84682,4700,4700,1,1.0,completed
+D151_T3_d100_xing_uc,D151,T3,100%,xing,84682,4700,4700,1,1.0,completed
+D151_T3_d50_xing_uc,D151,T3,50%,xing,84682,4700,4700,1,1.0,completed
+D176_T1_d0_xing_uc,D176,T1,0%,xing,81120,47秒,47秒,1,1.0,completed
+D151_T3_d25_xing_uc,D151,T3,25%,xing,84682,4700,4700,1,1.0,completed
+D176_T1_d50_xing_uc,D176,T1,50%,xing,81120,47秒,47秒,1,1.0,completed
+D176_T1_d25_xing_uc,D176,T1,25%,xing,81120,47秒,47秒,1,1.0,completed
+D176_T1_d100_xing_uc,D176,T1,100%,xing,81120,47秒,47秒,1,1.0,completed
+D176_T2_d50_xing_uc,D176,T2,50%,xing,81123,文档中没有,47秒,0,0.0,completed
+D176_T1_d75_xing_uc,D176,T1,75%,xing,81120,47秒,47秒,1,1.0,completed
+D176_T2_d75_xing_uc,D176,T2,75%,xing,81123,文档中没有,47秒,0,0.0,completed
+D176_T2_d25_xing_uc,D176,T2,25%,xing,81123,文档中没有,47秒,0,0.0,completed
+D176_T2_d0_xing_uc,D176,T2,0%,xing,81123,文档中没有,47秒,0,0.0,completed
+D176_T2_d100_xing_uc,D176,T2,100%,xing,81123,47秒,47秒,1,1.0,completed
+D176_T3_d0_xing_uc,D176,T3,0%,xing,81141,47秒,47秒,1,1.0,completed
+D176_T3_d100_xing_uc,D176,T3,100%,xing,81141,47秒,47秒,1,1.0,completed
+D176_T3_d75_xing_uc,D176,T3,75%,xing,81141,文档中没有,47秒,0,0.0,completed
+D176_T3_d50_xing_uc,D176,T3,50%,xing,81141,文档中没有,47秒,0,0.0,completed
+D152_T1_d0_xing_uc,D152,T1,0%,xing,85929,4831 seconds,4831,1,0.667,completed
+D176_T3_d25_xing_uc,D176,T3,25%,xing,81141,47秒,47秒,1,1.0,completed
+D152_T1_d25_xing_uc,D152,T1,25%,xing,85929,4831 seconds,4831,1,0.667,completed
+D152_T2_d0_xing_uc,D152,T2,0%,xing,85929,4831 seconds,4831,1,0.667,completed
+D152_T1_d100_xing_uc,D152,T1,100%,xing,85929,4831 seconds,4831,1,0.667,completed
+D152_T1_d50_xing_uc,D152,T1,50%,xing,85929,Not in document,4831,0,0.0,completed
+D152_T1_d75_xing_uc,D152,T1,75%,xing,85929,4831,4831,1,1.0,completed
+D152_T2_d25_xing_uc,D152,T2,25%,xing,85929,4831 seconds,4831,1,0.667,completed
+D152_T2_d100_xing_uc,D152,T2,100%,xing,85929,Not in document,4831,0,0.0,completed
+D152_T2_d75_xing_uc,D152,T2,75%,xing,85929,Not in document,4831,0,0.0,completed
+D152_T3_d0_xing_uc,D152,T3,0%,xing,85946,4831,4831,1,1.0,completed
+D152_T3_d25_xing_uc,D152,T3,25%,xing,85946,4831 seconds,4831,1,0.667,completed
+D152_T2_d50_xing_uc,D152,T2,50%,xing,85929,Not in document,4831,0,0.0,completed
+D152_T3_d50_xing_uc,D152,T3,50%,xing,85946,4831 seconds,4831,1,0.667,completed
+D152_T3_d75_xing_uc,D152,T3,75%,xing,85946,Not in document,4831,0,0.0,completed
+D152_T3_d100_xing_uc,D152,T3,100%,xing,85946,4831,4831,1,1.0,completed
+D005_T1_d50_xing_uc,D005,T1,50%,xing,80743,"£5,248","£5,248",1,1.0,completed
+D005_T1_d75_xing_uc,D005,T1,75%,xing,80743,"£5,248","£5,248",1,1.0,completed
+D005_T1_d0_xing_uc,D005,T1,0%,xing,80743,"£5,248","£5,248",1,1.0,completed
+D005_T1_d25_xing_uc,D005,T1,25%,xing,80743,"£5,248","£5,248",1,1.0,completed
+D005_T1_d100_xing_uc,D005,T1,100%,xing,80743,"£5,248","£5,248",1,1.0,completed
+D005_T2_d100_xing_uc,D005,T2,100%,xing,80742,"£5,248","£5,248",1,1.0,completed
+D005_T2_d75_xing_uc,D005,T2,75%,xing,80742,"£5,248","£5,248",1,1.0,completed
+D005_T3_d25_xing_uc,D005,T3,25%,xing,80756,"£5,248","£5,248",1,1.0,completed
+D005_T2_d0_xing_uc,D005,T2,0%,xing,,,"£5,248",,,failed
+D005_T3_d50_xing_uc,D005,T3,50%,xing,80756,"£5,248","£5,248",1,1.0,completed
+D005_T3_d75_xing_uc,D005,T3,75%,xing,80756,"£5,248","£5,248",1,1.0,completed
+D005_T3_d100_xing_uc,D005,T3,100%,xing,80756,"£5,248","£5,248",1,1.0,completed
+D005_T2_d25_xing_uc,D005,T2,25%,xing,,,"£5,248",,,failed
+D005_T2_d50_xing_uc,D005,T2,50%,xing,,,"£5,248",,,failed
+D005_T3_d0_xing_uc,D005,T3,0%,xing,80755,"£5,248","£5,248",1,1.0,completed
